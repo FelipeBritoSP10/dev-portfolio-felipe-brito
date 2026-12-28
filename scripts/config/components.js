@@ -17,6 +17,7 @@ export const projectCards = [
     "brito-tasks",
     "quiz-interativo",
     "plataforma-tea",
+    "triagem-ocular-pibic",
     "mymoney",
     "numerix",
     "sistema-medicamentos",
